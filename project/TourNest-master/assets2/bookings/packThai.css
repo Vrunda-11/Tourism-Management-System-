@@ -1,0 +1,13 @@
+.logo a, .logo a:hover, .logo a:focus{
+    color: #fff;
+    font-size:24px;
+    font-family: 'Poppins', sans-serif;
+    text-transform: capitalize;
+    font-weight: 600;
+    margin: 14px 0px 0;
+    padding: 10px 0 0 0;
+}
+.logo a span{
+    color: #00d8ff;
+    text-transform: capitalize;
+}
